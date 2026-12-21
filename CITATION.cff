@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite this research package using the DOI assigned to the published release."
+title: "Transferability limits of mHVSR-based VS30 prediction to low-cost Raspberry Shake records in Peru: spatial evaluation of surrogate models and a regional recalibration test (data and code)"
+authors:
+  - family-names: Mio Huamani
+    given-names: Rocío Alexandra
+  - family-names: Mayhua Vera
+    given-names: Ana
+version: 1.0.0
+type: dataset
